@@ -1,0 +1,1 @@
+1. For `Channel` defaults, should `libconda` keep conda-like implicit behavior (`defaults` -> main+r, unnamed channels -> `conda.anaconda.org`) or require all defaults to be provided by an explicit config object at construction time?
